@@ -144,3 +144,5 @@ $("logout").addEventListener("click", async () => {
   currentSubscriptionUrl = ""; showAuth(); setMode("login");
 });
 checkSession();
+function showSitePage(page){document.querySelectorAll(".site-page").forEach(el=>el.classList.toggle("active",el.id==="site-"+page));document.querySelectorAll(".site-link").forEach(el=>el.classList.toggle("active",el.dataset.sitePage===page));window.scrollTo({top:0,behavior:"smooth"});if(page==="account"&&currentUser)navigate("overview")}
+document.querySelectorAll("[data-site-page]").forEach(el=>el.addEventListener("click",event=>{event.preventDefault();showSitePage(el.dataset.sitePage)}));
