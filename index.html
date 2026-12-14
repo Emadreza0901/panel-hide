@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1c">
+  <meta name="description" content="IRAN HIDE — پنل مدیریت اتصال‌های خصوصی">
+  <title>IRAN HIDE | پنل کاربری</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="IRAN HIDE">
+        <span class="brand-mark">IH</span><span class="brand-name">IRAN <b>HIDE</b><small>PRIVATE CONNECTIONS</small></span>
+      </a>
+      <div class="top-actions"><span class="status-pill"><i></i> سرویس فعال</span><button class="ghost-btn" id="theme-status" type="button">نسخه وب</button></div>
+    </header>
+
+    <section class="auth-layout" id="auth-view">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> CONTROL YOUR CONNECTION</div>
+        <h1>اتصال امن،<br><em>مدیریت ساده.</em></h1>
+        <p>همه تنظیمات و کانفیگ‌هایت را در یک پنل یکپارچه مدیریت کن؛ سریع، مرتب و همیشه در دسترس.</p>
+        <div class="hero-points"><span>✦ مدیریت کانفیگ‌ها</span><span>✦ اشتراک اختصاصی</span><span>✦ همگام با اپلیکیشن</span></div>
+        <div class="hero-orbit"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-core"><span>IH</span><i></i></div><b class="orbit-label label-a">PRIVATE</b><b class="orbit-label label-b">CONNECTED</b></div>
+      </div>
+      <div class="auth-card">
+        <div class="auth-heading"><span class="mini-mark">IH</span><div><h2 id="auth-title">خوش برگشتی</h2><p id="auth-subtitle">برای ورود به پنل، اطلاعاتت را وارد کن.</p></div></div>
+        <div class="auth-tabs"><button class="auth-tab active" data-mode="login" type="button">ورود</button><button class="auth-tab" data-mode="register" type="button">ساخت حساب</button></div>
+        <form id="auth-form">
+          <label for="email">ایمیل</label><div class="field"><span>✉</span><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required></div>
+          <label for="password">رمز عبور</label><div class="field"><span>⌑</span><input id="password" name="password" type="password" autocomplete="current-password" placeholder="رمز عبور" minlength="12" required><button class="show-pass" type="button" id="toggle-password">نمایش</button></div>
+          <p class="hint" id="password-hint">حداقل ۱۲ کاراکتر</p>
+          <button class="primary-btn" id="auth-submit" type="submit"><span>ورود به حساب</span><b>←</b></button>
+          <p class="form-message" id="auth-message" role="status"></p>
+        </form>
+        <div class="secure-note"><span>▣</span> ارتباط امن با سرور IRAN HIDE</div>
+      </div>
+    </section>
+
+    <section class="dashboard hidden" id="dashboard-view">
+      <aside class="sidebar">
+        <div class="side-label">فضای کاربری</div>
+        <button class="side-link active" data-page="overview"><span>◫</span> نمای کلی</button>
+        <button class="side-link" data-page="configs"><span>⌘</span> کانفیگ‌های من</button>
+        <button class="side-link" data-page="subscription"><span>◎</span> اشتراک من</button>
+        <div class="side-bottom"><div class="user-chip"><span class="avatar">IH</span><div><b id="side-email">کاربر</b><small>حساب شخصی</small></div></div><button id="logout" class="logout-btn">خروج از حساب ↗</button></div>
+      </aside>
+      <div class="dashboard-main">
+        <div class="dash-heading"><div><div class="eyebrow">YOUR PRIVATE SPACE</div><h1 id="page-title">نمای کلی</h1><p id="welcome-text">به پنل IRAN HIDE خوش آمدی.</p></div><span class="online-chip"><i></i> آنلاین</span></div>
+        <div id="page-overview" class="page-content">
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-icon purple">⌘</span><small>کانفیگ‌های ذخیره‌شده</small><strong id="config-count">۰</strong><span class="stat-foot">از <b id="config-max">۱۰۰</b> کانفیگ مجاز</span></article>
+            <article class="stat-card"><span class="stat-icon blue">◎</span><small>وضعیت حساب</small><strong class="status-text">فعال</strong><span class="stat-foot">حساب کاربری آماده استفاده است</span></article>
+            <article class="stat-card"><span class="stat-icon mint">⌁</span><small>اتصال سرویس</small><strong class="status-text">متصل</strong><span class="stat-foot">ارتباط با سرور برقرار است</span></article>
+          </div>
+          <div class="content-card quick-card"><div><span class="section-kicker">QUICK ACTION</span><h3>یک کانفیگ جدید اضافه کن</h3><p>متن کانفیگت را ذخیره کن تا در لینک اشتراک و اپلیکیشن در دسترس باشد.</p></div><button class="primary-btn compact" data-go="configs">افزودن کانفیگ <b>←</b></button></div>
+          <div class="content-card"><div class="card-title-row"><div><span class="section-kicker">RECENT ACTIVITY</span><h3>شروع سریع</h3></div><span class="subtle-tag">راهنما</span></div><div class="steps"><div><b>01</b><span><strong>کانفیگ را اضافه کن</strong><small>نام و متن کانفیگ را وارد کن.</small></span></div><div><b>02</b><span><strong>لینک اشتراک بساز</strong><small>لینک اختصاصی خودت را دریافت کن.</small></span></div><div><b>03</b><span><strong>در اپلیکیشن استفاده کن</strong><small>حساب وب و اپلیکیشن به یک پایگاه داده متصل‌اند.</small></span></div></div></div>
+        </div>
+        <div id="page-configs" class="page-content hidden">
+          <div class="content-card"><div class="card-title-row"><div><span class="section-kicker">CONFIGURATION VAULT</span><h3>افزودن کانفیگ</h3><p class="card-desc">اطلاعات کانفیگ به‌صورت خصوصی در حساب تو ذخیره می‌شود.</p></div><span class="subtle-tag" id="config-limit">۰ / ۱۰۰</span></div>
+            <form id="config-form" class="config-form"><div class="config-name-wrap"><label for="config-name">نام کانفیگ</label><input id="config-name" maxlength="80" placeholder="مثلاً سرور اصلی" required></div><div><label for="config-data">متن کانفیگ</label><textarea id="config-data" maxlength="65536" rows="5" placeholder="متن کانفیگ را اینجا قرار بده..." required></textarea></div><button class="primary-btn compact" type="submit">ذخیره کانفیگ <b>＋</b></button><p class="form-message" id="config-message"></p></form>
+          </div>
+          <div class="content-card"><div class="card-title-row"><div><span class="section-kicker">SAVED CONFIGS</span><h3>کانفیگ‌های ذخیره‌شده</h3></div></div><div id="config-list" class="config-list"><div class="empty-state">هنوز کانفیگی ذخیره نکرده‌ای.</div></div></div>
+        </div>
+        <div id="page-subscription" class="page-content hidden">
+          <div class="content-card subscription-card"><div class="subscription-art"><div class="sub-orbit">◎</div><span>YOUR PERSONAL SUBSCRIPTION</span></div><div class="subscription-info"><span class="section-kicker">SUBSCRIPTION LINK</span><h3>لینک اشتراک اختصاصی</h3><p>با این لینک می‌توانی کانفیگ‌های ذخیره‌شده را در برنامه سازگار وارد یا به‌روزرسانی کنی.</p><div class="link-output" id="subscription-output">برای ساخت لینک روی دکمه زیر بزن.</div><div class="button-row"><button class="primary-btn compact" id="generate-subscription">ساخت / نوسازی لینک <b>↻</b></button><button class="secondary-btn" id="copy-subscription" disabled>کپی لینک</button></div><p class="form-message" id="subscription-message"></p><p class="warning-note">با نوسازی لینک، لینک قبلی دیگر معتبر نخواهد بود.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <footer><span>© 2026 IRAN HIDE</span><span>BUILT FOR YOUR PRIVACY</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
